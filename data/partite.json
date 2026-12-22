@@ -122,10 +122,10 @@
         "is_free": true
       },
       {
-        "id": "l_3zsMpo",
+        "id": "l_1Isor4",
         "name": "Bundesliga",
-        "country_code": "AUT",
-        "image_url": "https://cdn.pitchapi.dev/images/leagues/ab03095cf3cc559226c13cadabffdede1ed5217913c05fa4d1bb5a0e612176fd.webp",
+        "country_code": "GER",
+        "image_url": "https://cdn.pitchapi.dev/images/leagues/f798d3b662336f2336cbd121d4e83958ae3205fb9922b6716e2e9bd5eb7c6050.webp",
         "seasons": [
           "2021/2022",
           "2022/2023",
@@ -137,10 +137,10 @@
         "is_free": true
       },
       {
-        "id": "l_1Isor4",
+        "id": "l_3zsMpo",
         "name": "Bundesliga",
-        "country_code": "GER",
-        "image_url": "https://cdn.pitchapi.dev/images/leagues/f798d3b662336f2336cbd121d4e83958ae3205fb9922b6716e2e9bd5eb7c6050.webp",
+        "country_code": "AUT",
+        "image_url": "https://cdn.pitchapi.dev/images/leagues/ab03095cf3cc559226c13cadabffdede1ed5217913c05fa4d1bb5a0e612176fd.webp",
         "seasons": [
           "2021/2022",
           "2022/2023",
@@ -839,6 +839,18 @@
         "is_free": true
       },
       {
+        "id": "l_20pNSc",
+        "name": "Super League",
+        "country_code": "CHN",
+        "image_url": "https://cdn.pitchapi.dev/images/leagues/16c4980bc106d956c909ad44cb630653ae43dcef874d4bab5cd1a671f76cbc37.webp",
+        "seasons": [
+          "2024",
+          "2025",
+          "2026"
+        ],
+        "is_free": true
+      },
+      {
         "id": "l_4d6Bwl",
         "name": "Super League",
         "country_code": "SUI",
@@ -850,18 +862,6 @@
           "2024/2025",
           "2025/2026",
           "2026/2027"
-        ],
-        "is_free": true
-      },
-      {
-        "id": "l_20pNSc",
-        "name": "Super League",
-        "country_code": "CHN",
-        "image_url": "https://cdn.pitchapi.dev/images/leagues/16c4980bc106d956c909ad44cb630653ae43dcef874d4bab5cd1a671f76cbc37.webp",
-        "seasons": [
-          "2024",
-          "2025",
-          "2026"
         ],
         "is_free": true
       },
@@ -1393,7 +1393,7 @@
       "Premiership": 6,
       "Serie B": 11
     },
-    "fetched_at": "2026-12-22T00:35:00.666914+00:00",
+    "fetched_at": "2026-12-22T13:59:49.284938+00:00",
     "matches": [
       {
         "id": "m_4LWU5f",
